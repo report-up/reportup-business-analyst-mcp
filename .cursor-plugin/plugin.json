@@ -1,0 +1,12 @@
+{
+  "name": "reportup-business-analyst",
+  "displayName": "ReportUp Business Analyst",
+  "version": "1.0.0",
+  "description": "Connect your AI assistant to ReportUp's Business Analyst workspace to inspect and manage spaces, projects, observations, versions, and takeaways.",
+  "author": "ReportUp",
+  "homepage": "https://app.reportup.gr",
+  "repository": "https://github.com/report-up/reportup-business-analyst-mcp",
+  "license": "MIT",
+  "icon": "assets/reportup-icon-light-512.png",
+  "mcpServers": ".mcp.json"
+}

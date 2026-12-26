@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reportup-business-analyst": {
+      "type": "http",
+      "url": "https://app.reportup.gr/mcp"
+    }
+  }
+}

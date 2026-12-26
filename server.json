@@ -1,0 +1,48 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "gr.reportup/business-analyst",
+  "title": "ReportUp Business Analyst",
+  "description": "Read and update ReportUp Business Analyst spaces, projects, observations, and takeaways via OAuth.",
+  "version": "1.0.0",
+  "websiteUrl": "https://app.reportup.gr",
+  "icons": [
+    {
+      "src": "https://app.reportup.gr/mcp-assets/reportup-icon-light.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://app.reportup.gr/mcp-assets/reportup-icon-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "dark"
+    },
+    {
+      "src": "https://app.reportup.gr/mcp-assets/reportup-icon-light-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://app.reportup.gr/mcp-assets/reportup-icon-dark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "dark"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.reportup.gr/mcp"
+    }
+  ]
+}
